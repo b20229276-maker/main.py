@@ -1,0 +1,10 @@
+pyTelegramBotAPI
+requests
+opencv-python
+numpy
+pycryptodome
+hsopyt
+SignerPy
+signer
+aiohttp
+MedoSigner
